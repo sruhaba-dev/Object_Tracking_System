@@ -407,7 +407,7 @@ This project demonstrates practical implementation of:
 
 ## Author
 
-**Humaira**
+**Ruhaba**
 
 ## License
 
